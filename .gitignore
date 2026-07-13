@@ -1,0 +1,8 @@
+# Cheapwine files and directories
+.cheapwine/
+distillery.json
+
+# Temporary files & backups
+*.swp
+*~
+.DS_Store
