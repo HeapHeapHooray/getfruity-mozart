@@ -2,7 +2,7 @@
 
 `getfruity-mozart` is [getfruity](https://github.com/HeapHeapHooray/getfruity) on steroids! It automates the setup of a project-based Wine prefix using `cheapwine` and packages a custom collection of (free and paid) plugins.
 
-This repository contains the `mozart.sh` script, which automatically bootstraps the entire runtime environment, downloads the installers, and configures everything (including applying the EDIROL Orchestral registry patch).
+This repository contains the `mozart.sh` script, which automatically bootstraps the entire runtime environment, downloads the installers, and configures everything (including applying the [EDIROL Orchestral registry patch](https://github.com/HeapHeapHooray/edirol-orchestral-patch)).
 
 ---
 
